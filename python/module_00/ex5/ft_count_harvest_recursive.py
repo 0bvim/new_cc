@@ -1,4 +1,4 @@
-def ft_count_harvest_recursive():
+def ft_count_harvest_recursive() -> None:
     days_until_harvest: int = int(input("Days until harvest: "))
 
     def recursive_count(current_day: int, target_day: int):
